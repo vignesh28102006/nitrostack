@@ -18,7 +18,7 @@ NitroStack is organized as a monorepo with three main packages:
 
 ```bash
 cd typescript
-npm run build:all
+npm run build
 ```
 
 ### 2. Link All Packages Globally
@@ -90,7 +90,12 @@ When done with local development:
 
 ```bash
 cd typescript
-npm run unlink:all
+cd packages/core
+npm unlink -g
+cd ../widgets
+npm unlink -g
+cd ../cli
+npm unlink -g
 ```
 
 Then in your test projects:
